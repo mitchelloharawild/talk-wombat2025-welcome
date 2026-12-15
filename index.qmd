@@ -15,6 +15,16 @@ filters:
 callout-appearance: simple
 editor_options: 
   chunk_output_type: console
+pagetitle: "Welcome to WOMBAT 2025"
+date: 2025-09-30
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "WOMBAT 2025"
+  event-place: "Melbourne, Australia"
+  genre: "Welcome"
+slides-hub:
+  slug: wombat2025-event
+  listed: false
 ---
 
 ```{r}
